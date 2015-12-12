@@ -7,3 +7,4 @@
 - [Tips](https://github.com/akaimo/iidaPro-2015/wiki/Tips)
 - [Contact](https://github.com/akaimo/iidaPro-2015/wiki/Contact)
 - [Setting](https://github.com/akaimo/iidaPro-2015/wiki/Setting)
+- [DB, NSUserDefaults](https://github.com/akaimo/iidaPro-2015/wiki/DB,-NSUserDefaults)

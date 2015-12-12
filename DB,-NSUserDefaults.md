@@ -49,20 +49,20 @@ DBやNSUserDefaultsに保存されている項目の一覧です。
 ユーザーが登録した地域の情報です。  
 ```
     district =     {
-        area = "\U591a\U6469\U533a";
+        area = "多摩区";
         "bigRefuse_1" = 1;
         "bigRefuse_2" = 3;
-        "bigRefuse_date" = "\U6708";
+        "bigRefuse_date" = "月";
         bottle = "\U91d1";
-        mixedPaper = "\U6708";
-        "normal_1" = "\U6c34";
-        "normal_2" = "\U571f";
+        mixedPaper = "金";
+        "normal_1" = "水";
+        "normal_2" = "土";
         num = 234;
-        office = "\U591a\U6469";
-        plastic = "\U706b";
-        read = "\U307f\U305f";
-        "read_head" = "\U307f";
-        town = "\U4e09\U7530";
+        office = "多摩";
+        plastic = "火";
+        read = "みた";
+        "read_head" = "み";
+        town = "三田";
     };
 ```
 

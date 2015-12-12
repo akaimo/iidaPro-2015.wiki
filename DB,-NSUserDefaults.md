@@ -53,8 +53,8 @@ DBやNSUserDefaultsに保存されている項目の一覧です。
         "bigRefuse_1" = 1;
         "bigRefuse_2" = 3;
         "bigRefuse_date" = "月";
-        bottle = "\U91d1";
-        mixedPaper = "金";
+        bottle = "金";
+        mixedPaper = "月";
         "normal_1" = "水";
         "normal_2" = "土";
         num = 234;

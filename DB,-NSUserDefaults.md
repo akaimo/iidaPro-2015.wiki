@@ -70,7 +70,7 @@ DBやNSUserDefaultsに保存されている項目の一覧です。
 デフォルトアラームのデータです。  
 ```
     defaultAlarm =     {
-        bigRefuse =         {
+        bigRefuse_date =         {
             switch = off;
             time = "08:00";
         };
